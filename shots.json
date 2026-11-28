@@ -1,0 +1,6 @@
+[
+  { "file": "1-board-desktop.png", "path": "#/", "viewport": { "width": 1280, "height": 800 }, "shows": "The board at 1280x800: 75 deals, the score and verdict on each, the search box, the store and discount filters and the category chips." },
+  { "file": "2-deal-desktop.png", "path": "#/deal/ring-2k-battery-doorbell-2026-release-sp-20", "viewport": { "width": 1280, "height": 800 }, "shows": "One deal at 1280x800: both prices, the verdict with the category norm it was judged against, the deal score, when the price was read and which source it came from." },
+  { "file": "3-board-phone.png", "path": "#/", "viewport": { "width": 390, "height": 844 }, "shows": "The same board at 390x844: one card per row, the filters stacked above it, the chips scrolling sideways." },
+  { "file": "4-deal-phone.png", "path": "#/deal/ring-2k-battery-doorbell-2026-release-sp-20", "viewport": { "width": 390, "height": 844 }, "shows": "One deal at 390x844." }
+]

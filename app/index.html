@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Radar · Black Friday 2026</title>
+<meta name="description" content="Black Friday and Cyber Monday deals, read from named sources, scored against each category's normal discount.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#deals">Skip to deals</a>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-text">Deal<b>Radar</b></span>
+    </a>
+    <p class="brand-sub">Black Friday &amp; Cyber Monday, checked by hand</p>
+    <dl class="ticker" id="ticker">
+      <div><dt>Deals</dt><dd id="stat-count">—</dd></div>
+      <div><dt>Stores</dt><dd id="stat-stores">—</dd></div>
+      <div><dt>Deepest cut</dt><dd id="stat-deepest">—</dd></div>
+      <div><dt>Prices read</dt><dd id="stat-checked">—</dd></div>
+    </dl>
+  </div>
+</header>
+
+<form class="controls" id="controls" role="search" autocomplete="off">
+  <div class="control control-search">
+    <label for="q">Search</label>
+    <input id="q" name="q" type="search" placeholder="AirPods, OLED, robot vacuum…">
+  </div>
+
+  <div class="control">
+    <label for="store">Store</label>
+    <select id="store" name="store"><option value="">Any store</option></select>
+  </div>
+
+  <div class="control">
+    <label for="discount">At least off</label>
+    <select id="discount" name="discount">
+      <option value="0">Any discount</option>
+      <option value="15">15% off</option>
+      <option value="25">25% off</option>
+      <option value="35">35% off</option>
+      <option value="50">50% off</option>
+    </select>
+  </div>
+
+  <div class="control">
+    <label for="sort">Sort by</label>
+    <select id="sort" name="sort">
+      <option value="score">Deal score</option>
+      <option value="discount">Biggest discount</option>
+      <option value="save">Most dollars saved</option>
+      <option value="price">Lowest price</option>
+      <option value="name">Name A–Z</option>
+    </select>
+  </div>
+
+  <fieldset class="control control-cats">
+    <legend>Category</legend>
+    <div class="chips" id="cats"></div>
+  </fieldset>
+</form>
+
+<main>
+  <p class="result-line" id="result-line" aria-live="polite"></p>
+  <section class="grid" id="deals" aria-label="Deals"></section>
+  <p class="empty" id="empty" hidden>No deal matches those filters. <button type="button" class="linkish" id="reset">Clear them</button>.</p>
+</main>
+
+<footer class="foot">
+  <p>Prices are the ones the sources below published, read at <time id="foot-checked">—</time>. They move: check the store before you buy.</p>
+  <p class="foot-src" id="foot-src"></p>
+  <p class="foot-note">Deal score compares a cut with the typical cut in its own category, so 30% off a laptop and 30% off a TV do not count the same.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
